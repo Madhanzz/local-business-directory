@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "772313457239",
+    "project_id": "localbusinessdirectory-43595",
+    "storage_bucket": "localbusinessdirectory-43595.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772313457239:android:84a571b3c21c3b36f9b912",
+        "android_client_info": {
+          "package_name": "com.example.local_business_directory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfnZF165-iipil-ZuDV6qYcviuxPsjcx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
