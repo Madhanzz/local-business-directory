@@ -1,27 +1,50 @@
 name: local_business_directory
-description: "A new Flutter project."
+description: A new Flutter project.
 publish_to: 'none'
 
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.8.1
+  sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
-  url_launcher: ^6.2.6
-  provider: ^6.1.2
+
+  http: ^0.13.6  
+
+  # Firebase Core - essential to connect Firebase with Flutter
   firebase_core: ^2.27.0
+
+  # Cloud Firestore for DB
   cloud_firestore: ^4.15.0
+
+  # Firebase Authentication (optional if you handle user login)
   firebase_auth: ^4.17.0
+
+  # Firebase Storage - to upload/store shop images
+  firebase_storage: ^11.0.0
+
+  # Image Picker for selecting images from gallery/camera
   image_picker: ^1.0.5
-  geolocator: ^11.0.0         # ✅ For location services
-  flutter_rating_bar: ^4.0.1  # ✅ Added for star rating
+
+  # Geolocator for getting current location
+  geolocator: ^11.0.0
+
+  # URL launcher for opening external links like Google Maps
+  url_launcher: ^6.2.6
+
+  # State management solution used (provider package)
+  provider: ^6.1.2
+
+  # Star rating bar for showing and submitting ratings
+  flutter_rating_bar: ^4.0.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+
+  # Flutter lints for recommended linting rules
   flutter_lints: ^3.0.1
 
 flutter:

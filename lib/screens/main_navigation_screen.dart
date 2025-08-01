@@ -1,23 +1,31 @@
 import 'package:flutter/material.dart';
 import 'business_list_screen.dart';
 import 'profile_screen.dart';
-import 'add_shop_screen.dart'; // <-- You'll create this later
+import 'add_shop_screen.dart';
 
 class MainNavigationScreen extends StatefulWidget {
-  const MainNavigationScreen({super.key});
+  final int selectedIndex;
+
+  const MainNavigationScreen({super.key, this.selectedIndex = 0}); // ✅ Added selectedIndex
 
   @override
   State<MainNavigationScreen> createState() => _MainNavigationScreenState();
 }
 
 class _MainNavigationScreenState extends State<MainNavigationScreen> {
-  int _currentIndex = 0;
+  late int _currentIndex;
 
   final List<Widget> _screens = const [
     BusinessListScreen(),
-    AddShopScreen(), // <-- Placeholder for shop add page
+    AddShopScreen(),
     ProfileScreen(),
   ];
+
+  @override
+  void initState() {
+    super.initState();
+    _currentIndex = widget.selectedIndex; // ✅ Initialize from passed index
+  }
 
   @override
   Widget build(BuildContext context) {

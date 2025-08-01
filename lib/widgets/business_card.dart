@@ -28,7 +28,8 @@ class BusinessCard extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               Icon(Icons.star, color: Colors.orangeAccent, size: 18),
-              Text(business.rating),
+              Text('${business.averageRating.toStringAsFixed(1)} ⭐'),
+
             ],
           ),
         ),

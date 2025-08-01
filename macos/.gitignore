@@ -5,3 +5,15 @@
 # Xcode-related
 **/dgph
 **/xcuserdata/
+
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.idea/
+.vscode/
+*.iml
+.env
+

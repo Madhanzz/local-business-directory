@@ -21,7 +21,8 @@ class DiscoverCard extends StatelessWidget {
           'Discover: ${business.name}',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
-        subtitle: Text('${business.category} • ${business.location} • ⭐ ${business.rating}'),
+        subtitle: Text('${business.category} • ${business.location} • ⭐ ${business.averageRating.toStringAsFixed(1)}'),
+
         trailing: Icon(Icons.explore),
         onTap: () {
          Navigator.push(
