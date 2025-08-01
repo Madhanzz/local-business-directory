@@ -1,19 +1,54 @@
 # Flutter-related
-**/Flutter/ephemeral/
-**/Pods/
-
-# Xcode-related
-**/dgph
-**/xcuserdata/
-
-build/
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
 .packages
 .pub-cache/
-.idea/
-.vscode/
-*.iml
-.env
+build/
+**/build/
+**/Flutter/ephemeral/
+**/Pods/
 
+# Android-related
+**/android/app/build/
+**/android/.gradle/
+**/android/.idea/
+**/*.keystore
+
+# iOS/Xcode-related
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Runner.xcworkspace/
+**/ios/Runner.xcodeproj/project.xcworkspace/
+**/ios/.generated/
+**/*.xcworkspace
+**/*.xcuserstate
+**/*.xcuserdata
+**/dgph
+**/xcuserdata/
+
+# macOS
+**/.DS_Store
+**/.AppleDouble
+**/.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code and IntelliJ-related
+.vscode/
+.idea/
+*.iml
+
+# Environment and sensitive files
+.env
+.env.*
+
+# Logs
+*.log
+pubspec.lock
